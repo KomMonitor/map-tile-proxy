@@ -1,4 +1,5 @@
-FROM node:22-alpine
+# Pinned to a patched Node.js release (>= 22.23.4 fixes CVE-2026-111497, Brotli decoder OOB write).
+FROM node:22.23.4-alpine
 
 WORKDIR /app
 
