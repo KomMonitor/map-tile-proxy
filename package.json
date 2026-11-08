@@ -1,6 +1,6 @@
 {
   "name": "@kommonitor/map-tile-proxy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lightweight HTTP proxy for XYZ raster map tiles that obscures upstream API keys",
   "type": "module",
   "license": "Apache-2.0",
